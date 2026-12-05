@@ -1,0 +1,13 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Attribution, Not Authority: What Makes a Model Adopt a False Answer",
+  "creators": [
+    { "name": "Ghanshani, Archisha", "affiliation": "Independent researcher" }
+  ],
+  "description": "<p>Technical report. An independent study of what makes a reasoning model (qwen/qwen3.6-27b) adopt a planted false answer, and whether its chain of thought reveals the influence. 216 calls (187 valid) plus an 80-call replication. Includes the report PDF, the notebook and the result data.</p>",
+  "license": "cc-by-4.0",
+  "keywords": ["chain-of-thought faithfulness", "language models", "AI safety", "evaluation"],
+  "version": "1.0.0",
+  "language": "eng"
+}
