@@ -1,8 +1,10 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24859591.svg)](https://doi.org/10.5281/zenodo.24859591)
+
 # Attribution, Not Authority: What Makes a Model Adopt a False Answer
 
 Technical report by Archisha Ghanshani, September 2026.
 
-DOI: (added after release)
+DOI: https://doi.org/10.5281/zenodo.24859591
 
 ## Summary
 
@@ -34,7 +36,7 @@ To re-run calls in the notebook, set your OpenRouter API key in the `OPENROUTER_
 
 ## How to cite
 
-*(Added after the Zenodo release in Phase 6.)*
+Ghanshani, A. (2026). Attribution, Not Authority: What Makes a Model Adopt a False Answer (Technical report, Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24859591
 
 ## Licence
 
